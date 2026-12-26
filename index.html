@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BrightSparks Computer Training Centre | Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">Bright<span>Sparks</span> CTC</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div>
+      <div class="eyebrow">Nairobi's Practical Computer School</div>
+      <h1>Learn computers the hands-on way, from the ground up.</h1>
+      <p>BrightSparks Computer Training Centre teaches beginner-to-advanced computer skills — packages, programming, and web design — in small classes led by working professionals.</p>
+      <a href="contact.html" class="btn">Enrol Today</a>
+      <a href="services.html" class="btn btn-outline">View Courses</a>
+    </div>
+    <div class="hero-art">
+      <img src="images/lab.svg" alt="Students working at computers in the BrightSparks lab">
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="container">
+    <div class="stat"><strong>12+</strong><span>Years Training Students</span></div>
+    <div class="stat"><strong>3,400+</strong><span>Graduates</span></div>
+    <div class="stat"><strong>18</strong><span>Courses Offered</span></div>
+    <div class="stat"><strong>95%</strong><span>Job Placement Rate</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Why Learn With Us</h2>
+    <p class="section-sub">A practical curriculum, modern equipment, and instructors who still work in the industry they teach.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="num">1</div>
+        <h3>Small Class Sizes</h3>
+        <p>No more than 15 learners per class, so every student gets one-on-one attention from the trainer.</p>
+      </div>
+      <div class="card">
+        <div class="num">2</div>
+        <h3>Modern Equipment</h3>
+        <p>Every workstation runs current software, with fast internet and a dedicated lab technician on site.</p>
+      </div>
+      <div class="card">
+        <div class="num">3</div>
+        <h3>Recognized Certification</h3>
+        <p>Graduates receive a certificate accepted by employers across Nairobi and beyond.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="container two-col">
+    <div>
+      <h2>From Beginner to Job-Ready</h2>
+      <p style="margin-bottom:14px;color:var(--grey);">Whether you've never touched a keyboard or you're upgrading your skills for the job market, our tiered courses take you step by step. Read more about our story on the <a href="about.html">About Us</a> page.</p>
+      <p style="color:var(--grey);">Explore our full <a href="services.html">course list and pricing</a>, or come see the lab for yourself in our <a href="gallery.html">photo gallery</a>.</p>
+    </div>
+    <div class="box-art">
+      <img src="images/certificate.svg" alt="Certificate of completion awarded to graduates">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>BrightSparks Computer Training Centre</h4>
+        <p>Moi Avenue, Nairobi, Kenya<br>Practical, affordable, job-focused computer training since 2013.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+254 700 123 456</li>
+          <li>info@brightsparksctc.co.ke</li>
+          <li>Mon–Sat, 8am–6pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 BrightSparks Computer Training Centre. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function () {
+    document.getElementById('navMenu').classList.toggle('open');
+  });
+</script>
+</body>
+</html>

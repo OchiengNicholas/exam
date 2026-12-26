@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | BrightSparks Computer Training Centre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">Bright<span>Sparks</span> CTC</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding:56px 0;">
+  <div class="container" style="grid-template-columns:1fr;">
+    <div>
+      <div class="eyebrow">About Us</div>
+      <h1>Built by trainers who still work in tech.</h1>
+      <p>BrightSparks began in a single rented room with six computers. Today we're one of Nairobi's most trusted computer training centres — and we've kept the same hands-on teaching philosophy from day one.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container two-col">
+    <div>
+      <h2>Our Story</h2>
+      <p style="color:var(--grey);margin-bottom:14px;">BrightSparks Computer Training Centre was founded in 2013 by a group of IT professionals who noticed a gap: many computer courses in Nairobi were long on theory and short on practice. We set out to fix that.</p>
+      <p style="color:var(--grey);">Every course we teach is built around real tasks — typing real documents, building real spreadsheets, coding real web pages — so graduates leave able to actually do the job, not just describe it.</p>
+    </div>
+    <div class="box-art">
+      <img src="images/class.svg" alt="Trainer teaching a class of students at BrightSparks">
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="container">
+    <h2 class="section-title">Our Mission &amp; Vision</h2>
+    <p class="section-sub">What drives the way we teach, every single day.</p>
+    <div class="grid-3">
+      <div class="card">
+        <div class="num">M</div>
+        <h3>Mission</h3>
+        <p>To equip every learner, regardless of background, with practical computer skills that open doors to employment and self-employment.</p>
+      </div>
+      <div class="card">
+        <div class="num">V</div>
+        <h3>Vision</h3>
+        <p>To be East Africa's leading practical computer training centre, known for graduates who are genuinely job-ready.</p>
+      </div>
+      <div class="card">
+        <div class="num">C</div>
+        <h3>Core Values</h3>
+        <p>Practicality, affordability, respect for every learner's pace, and honesty about what a course can and can't do for you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2 class="section-title">Meet the Team</h2>
+    <p class="section-sub">A small, experienced team who split their week between teaching and real client work.</p>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Grace Mwangi</h3>
+        <p>Director &amp; Lead Trainer — 10 years in IT support and adult education.</p>
+      </div>
+      <div class="card">
+        <h3>Peter Otieno</h3>
+        <p>Web Development Trainer — freelance developer and instructor since 2016.</p>
+      </div>
+      <div class="card">
+        <h3>Aisha Hassan</h3>
+        <p>Office Applications Trainer — specialises in beginner and returning-learner classes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>BrightSparks Computer Training Centre</h4>
+        <p>Moi Avenue, Nairobi, Kenya<br>Practical, affordable, job-focused computer training since 2013.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+254 700 123 456</li>
+          <li>info@brightsparksctc.co.ke</li>
+          <li>Mon–Sat, 8am–6pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 BrightSparks Computer Training Centre. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function () {
+    document.getElementById('navMenu').classList.toggle('open');
+  });
+</script>
+</body>
+</html>

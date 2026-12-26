@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | BrightSparks Computer Training Centre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">Bright<span>Sparks</span> CTC</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding:56px 0;">
+  <div class="container" style="grid-template-columns:1fr;">
+    <div>
+      <div class="eyebrow">Gallery</div>
+      <h1>A look inside BrightSparks.</h1>
+      <p>Our lab, our classes, and our graduates — a small window into what a course here actually looks like.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="images/lab.svg" alt="Rows of computer workstations in the BrightSparks lab">
+        <div class="caption">Our main computer lab, open six days a week.</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/class.svg" alt="Trainer teaching a class of students at the front of the room">
+        <div class="caption">A Web Design class in session.</div>
+      </div>
+      <div class="gallery-item">
+        <img src="images/certificate.svg" alt="Certificate of completion presented to a graduate">
+        <div class="caption">Every graduate receives a certificate at our closing ceremony.</div>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:32px;color:var(--grey);">
+      Want to see the lab in person? <a href="contact.html">Book a visit</a> or check our full <a href="services.html">course list</a>.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>BrightSparks Computer Training Centre</h4>
+        <p>Moi Avenue, Nairobi, Kenya<br>Practical, affordable, job-focused computer training since 2013.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>+254 700 123 456</li>
+          <li>info@brightsparksctc.co.ke</li>
+          <li>Mon–Sat, 8am–6pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 BrightSparks Computer Training Centre. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('navToggle').addEventListener('click', function () {
+    document.getElementById('navMenu').classList.toggle('open');
+  });
+</script>
+</body>
+</html>
